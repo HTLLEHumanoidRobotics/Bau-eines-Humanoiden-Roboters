@@ -11,10 +11,6 @@ Momentan ist die HTL eine von 7 Schulen österreichs mit Pib
 
 ## Theorie
 
-Dieses Kapitel wird oft auch als _Literaturrecherche_ bezeichnet. Da gehört alles rein was der __normale__ Leser braucht um den praktischen Ansatz zu verstehen. Das bedeutet Sie brauchen einen roten Faden !
-
-Das sind z.B: allgemeine Definitionen, Beschreibung von fachspezifischen Vorgehensweisen, Frameworks, Theorie zu verwendeten Algorithmen, besondere Umstände, ...
-
 ### Was ist PIB
 Kurzes Kapitel über den nutzen von PIB kurzer Anschnitt der Oberflächen und Backgrounds (Plattform TRYB). Welche Version wir haben wie frühere Versionswechsel aussahen und wie Bauteile ausgetauscht werden können.
 
@@ -64,6 +60,4 @@ Anleitungen, Positives, Motoren und Kalibrierung, (Milestones bekommen unterkapi
 
 ### Schreiben eigener Programme in verschiedenen Sprachen
 
-
- Mit etwas Fließtext. Mit etwas Fließtext. Mit etwas Fließtext. Mit etwas Fließtext. Mit etwas Fließtext. Mit etwas Fließtext. Mit etwas Fließtext. Mit etwas Fließtext.
 
