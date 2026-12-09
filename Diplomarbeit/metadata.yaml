@@ -43,13 +43,11 @@ da-kurzfassung-en: Hier kommt eine englische Kurzfassung hin.
 
 
 da-kiquellen:
-- ki: ChatGPT4
-  short-prompt: Erklärung Pandoc
-  pdf-file: gpt-pandoc.pdf
+- ki: /
+  short-prompt: 
+  pdf-file:
 
-- ki: ChatGPT3.5
-  short-prompt: Aufbau eines Atoms
-  pdf-file: gpt-atom.pdf
+
 
 
 da-appendix:
